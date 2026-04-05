@@ -36,5 +36,8 @@ out/
 ### VS Code ###
 .vscode/
 
+### Local secrets (do not commit) ###
+application-local.properties
+
 ### Kotlin ###
 .kotlin
